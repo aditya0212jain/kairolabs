@@ -1,0 +1,17 @@
+:root { --ink: #1d1d27; --paper: #f4efe1; --line: #c9d6e6; --red: #d23c30; --blue: #2a6fdb; --pencil: #59607a; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); font: 18px/1.6 "Marker Felt", "Chalkboard SE", "Noteworthy", -apple-system, system-ui, sans-serif;
+  background: var(--paper) repeating-linear-gradient(transparent 0 31px, var(--line) 31px 32px);
+}
+main { max-width: 720px; margin: 0 auto; padding: 40px 24px 64px 56px; border-left: 2px solid rgba(210, 60, 48, .45); min-height: 100vh; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1 { font-size: 2.2rem; line-height: 1.1; margin: 0; }
+h2 { font-size: 1.35rem; margin: 28px 0 4px; }
+.sub { color: var(--pencil); margin: 2px 0 0; }
+a { color: var(--blue); }
+ul { padding-left: 22px; }
+.mail { display: inline-block; margin: 6px 0; padding: 8px 16px; border: 2px solid var(--ink); background: #fff8d0; color: var(--ink); text-decoration: none; font-size: 1.1rem; transform: rotate(-1deg); }
+footer { margin-top: 48px; color: var(--pencil); font-size: .95rem; }
+footer a { color: var(--pencil); }
